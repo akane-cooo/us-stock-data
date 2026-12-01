@@ -4,7 +4,7 @@
 
 ## 1. Introduction
 
-U.S. stock daily data in [Qlib's](https://github.com/microsoft/qlib) binary format **since 2019**. Each release is named after the latest trading date in its calendar (`YYYY-MM-DD`). The new release expected after each trading day.
+U.S. stock daily data in [Qlib's](https://github.com/microsoft/qlib) binary format **since 2018-01-02**. Each release is named after the latest trading date in its calendar (`YYYY-MM-DD`). The new release expected after each trading day.
 
 Currently there are 500+ stocks in the list: [us_stock_list.csv](./us_stock_list.csv). Feel free to submit issue if you would like to include specific stocks. 
 

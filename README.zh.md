@@ -4,7 +4,7 @@
 
 ## 1. 项目简介
 
-本项目提供 **2019 年以来**的美股日线数据，采用 [Qlib](https://github.com/microsoft/qlib) 二进制格式。每个发布版本以交易日历中的最新交易日命名（`YYYY-MM-DD`），预计在每个交易日结束后更新。
+本项目提供 **2018-01-02以来**的美股日线数据，采用 [Qlib](https://github.com/microsoft/qlib) 二进制格式。每个发布版本以交易日历中的最新交易日命名（`YYYY-MM-DD`），预计在每个交易日结束后更新。
 
 目前覆盖 500 多只股票，详见 [us_stock_list.csv](./us_stock_list.csv)。如果希望加入某只股票，欢迎提交 Issue。
 
