@@ -1,5 +1,7 @@
 # US Stock Data
 
+![Downloads](https://img.shields.io/github/downloads/akane-cooo/us-stock-data/total)
+
 [简体中文](./README.zh.md)
 
 ## 1. Introduction
